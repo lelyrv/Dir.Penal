@@ -1,4 +1,21 @@
 {
- "geradoEm": null,
- "leis": {}
+ "geradoEm": "2026-12-02",
+ "leis": {
+  "CP": {
+   "retratoDe": "2026-11-14",
+   "paginas": {}
+  },
+  "CC": {
+   "retratoDe": "2026-11-14",
+   "paginas": {}
+  },
+  "CLT": {
+   "retratoDe": "2026-11-14",
+   "paginas": {}
+  },
+  "CPP": {
+   "retratoDe": "2026-11-14",
+   "paginas": {}
+  }
+ }
 }
